@@ -1,0 +1,7 @@
+﻿CREATE TABLE [dbo].[RoomTypes]
+(
+	[Id] INT NOT NULL PRIMARY KEY IDENTITY, 
+    [Title] NVARCHAR(50) NOT NULL, 
+    [Description] NVARCHAR(250) NOT NULL, 
+    [PricePerNight] MONEY NOT NULL
+)

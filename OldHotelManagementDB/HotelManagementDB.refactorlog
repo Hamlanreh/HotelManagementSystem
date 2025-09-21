@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="4343a32a-558a-44e8-826d-f29ddad5fdc0" ChangeDateTime="08/21/2025 21:57:41">
+    <Property Name="ElementName" Value="[dbo].[Rooms].[RoomStataus]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Rooms]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Status" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="f6e6e1cc-16f2-44f0-b0c0-0159e06e9acf" ChangeDateTime="08/21/2025 22:06:55">
+    <Property Name="ElementName" Value="[dbo].[Bookings].[TotalCost]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[Bookings]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="Status" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="8039d31b-f8df-468c-90d7-f4948a7640ff" ChangeDateTime="09/08/2025 19:05:41">
+    <Property Name="ElementName" Value="[dbo].[RoomTypes].[Price]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[RoomTypes]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="PricePe" />
+  </Operation>
+  <Operation Name="Rename Refactor" Key="ff147f2f-a492-49aa-82fa-9cc6ec152633" ChangeDateTime="09/08/2025 19:05:55">
+    <Property Name="ElementName" Value="[dbo].[RoomTypes].[PricePe]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[dbo].[RoomTypes]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="PricePerNight" />
+  </Operation>
+</Operations>
